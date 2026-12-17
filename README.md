@@ -39,6 +39,9 @@ I am building on that experience with Python, SQL, analytics and machine learnin
 
 > Project descriptions below distinguish existing repositories from planned learning projects. Only verified, public work is linked.
 
+### [Engine Health Monitoring — Python Data Analytics](https://github.com/Ramkumar1792/reliability-infographic/tree/main/engine-data-analytics)
+A hands-on Python project using synthetic turbofan sensor data to validate records, analyze EGT, oil pressure and vibration trends, flag records for review using clearly labelled demo rules, and export charts and CSV results.
+
 ### [Reliability Infographic](https://github.com/Ramkumar1792/reliability-infographic)
 A visual engineering-focused repository. See the project README for its current scope and materials.
 
