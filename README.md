@@ -13,9 +13,6 @@
 **12 years in aerospace engineering — connecting operational evidence, engineering judgement and data-driven analysis.**
 
 <p>
-  <a href="https://github.com/Ramkumar1792">
-    <img src="https://img.shields.io/badge/GitHub-Ramkumar1792-181717?style=flat-square&logo=github" alt="GitHub profile"/>
-  </a>
   <img src="https://img.shields.io/badge/Domain-Aerospace%20%26%20Gas%20Turbines-0B6E99?style=flat-square" alt="Aerospace and gas turbines"/>
   <img src="https://img.shields.io/badge/Focus-Engineering%20Data%20Analytics-176B4D?style=flat-square" alt="Engineering data analytics"/>
   <img src="https://img.shields.io/badge/Building-Python%20%7C%20ML-6E40C9?style=flat-square" alt="Python and machine learning"/>
@@ -29,21 +26,19 @@
 
 I am an aerospace engineer with **12 years of experience** spanning gas-turbine engine in-service investigation, aftermarket technical support, engineering data analysis and reliability-focused activities.
 
-My work involves bringing together operational data, maintenance history, technical records and engineering evidence to support structured investigation and clear technical communication.
+My work brings together operational data, maintenance history, technical records and engineering evidence to support structured investigation and clear technical communication. I am extending this domain experience through practical Python, SQL, data analytics and machine learning.
 
-I am extending this domain experience through practical Python, SQL, data analytics and machine-learning projects, with an emphasis on explainable and reproducible engineering workflows.
+**Working principle:** engineering context first, data quality second, analysis third, and evidence-based conclusions throughout.
 
-**Core perspective:** engineering context first, data quality second, analysis third, and evidence-based conclusions throughout.
-
-## Areas of experience
+## Core capabilities
 
 | Aerospace & engineering | Data & automation | Analytical methods |
 |---|---|---|
-| Gas-turbine engine support | Python and Pandas | Exploratory data analysis |
+| Gas-turbine engine support | Python, Pandas | Exploratory data analysis |
 | In-service investigations | SQL | Trend and parameter analysis |
-| Technical records review | Excel and VBA | Data quality validation |
-| Maintenance and operational data | Power BI | Reliability concepts |
-| Engineering event assessment | Workflow automation | FMEA / FTA fundamentals |
+| Technical records review | Excel, VBA | Data quality validation |
+| Maintenance & operational data | Power BI | Reliability concepts |
+| Engineering event assessment | Git, GitHub | FMEA / FTA fundamentals |
 
 ## Technical toolkit
 
@@ -57,56 +52,70 @@ I am extending this domain experience through practical Python, SQL, data analyt
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </p>
 
-**Current learning track:** scikit-learn, statistical learning, model evaluation, anomaly detection and predictive-maintenance workflows. These are active development areas, not claims of production ML deployment.
+**Current learning track:** scikit-learn, statistical learning, model evaluation, anomaly detection and predictive-maintenance workflows. These are developing skills, not claims of production ML deployment.
 
-## Featured engineering portfolio
+## Featured project portfolio
+
+All datasets in these demonstration projects are synthetic. Each repository documents its assumptions and limitations.
 
 ### 1. Engine Health Monitoring — Python Data Analytics
+[Open project](https://github.com/Ramkumar1792/reliability-infographic/tree/main/engine-data-analytics)
 
-[![Explore project](https://img.shields.io/badge/Explore-Engine%20Data%20Analytics-1F6FEB?style=flat-square&logo=github)](https://github.com/Ramkumar1792/reliability-infographic/tree/main/engine-data-analytics)
+Pandas-based workflow for validating sample engine parameters, reviewing EGT/oil-pressure/vibration trends, calculating rolling averages, applying illustrative flags and exporting CSV/chart outputs.
 
-A reproducible starter project that analyzes a **synthetic** engine-parameter dataset.
+**Stack:** Python • Pandas • Matplotlib
 
-- Validates input records and numeric fields with Pandas.
-- Reviews EGT, oil-pressure and vibration trends.
-- Calculates rolling averages and transparent demonstration flags.
-- Exports a review CSV and parameter-trend visualization.
-- Includes documented assumptions, run instructions and engineering limitations.
+### 2. Engineering Reliability Toolkit
+[Open project](https://github.com/Ramkumar1792/reliability-infographic/tree/main/engineering-reliability-toolkit)
 
-**Stack:** Python • Pandas • Matplotlib • CSV
+Starter toolkit for two-parameter Weibull reliability and hazard calculations, life-data exploration and visualization. Current example fits only observed synthetic events; censored-data methods are not implemented.
 
-### 2. Reliability Engineering Knowledge Repository
+**Stack:** Python • NumPy • Pandas • SciPy • Matplotlib
 
-[![Explore repository](https://img.shields.io/badge/Explore-Reliability%20Repository-1F6FEB?style=flat-square&logo=github)](https://github.com/Ramkumar1792/reliability-infographic)
+### 3. Engineering Data Quality Checks
+[Open project](https://github.com/Ramkumar1792/reliability-infographic/tree/main/engineering-data-quality)
 
-A technical learning and communication space for reliability concepts, including FMEA, FTA, Weibull analysis and reliability-growth methods. Repository content is expanded as individual materials and examples are completed.
+Reusable CSV validation example covering required columns, missing values, duplicate identifiers and numeric-field parsing, with a machine-readable report.
 
-### 3. Automation
+**Stack:** Python • Pandas
 
-A private repository for personal automation work. Its source and contents are not publicly available.
+### 4. Predictive Maintenance — Baseline ML Workflow
+[Open project](https://github.com/Ramkumar1792/reliability-infographic/tree/main/predictive-maintenance-baseline)
+
+A beginner-friendly classification pipeline using synthetic condition data, a train/test split, a Random Forest baseline and classification metrics. It is a learning demonstration, not a real engine prediction model.
+
+**Stack:** Python • Pandas • scikit-learn
+
+### 5. Reliability Engineering Knowledge Repository
+[Open repository](https://github.com/Ramkumar1792/reliability-infographic)
+
+Visual and written learning material covering reliability fundamentals, FMEA, FTA, Weibull analysis and reliability-growth concepts as individual artifacts are developed.
+
+### 6. Automation
+Private repository for personal automation work. Its source and contents are not publicly visible.
 
 ---
 
-## Engineering analysis approach
-
-For data-oriented engineering problems, I use a disciplined workflow:
+## Engineering analysis workflow
 
 1. **Frame the question** — define the engineering objective, operating context and decision boundary.
 2. **Understand the evidence** — identify data sources, units, metadata, completeness and limitations.
-3. **Prepare the data** — validate records, handle missing or inconsistent values and preserve traceability.
+3. **Prepare the data** — validate records, handle inconsistencies and preserve traceability.
 4. **Analyze** — explore trends, compare relevant parameters and apply appropriate statistical methods.
-5. **Communicate** — present findings, assumptions, uncertainty and recommended next checks clearly.
+5. **Communicate** — present findings, assumptions, uncertainty and next checks clearly.
 6. **Verify** — keep analysis reproducible and separate exploratory indicators from approved engineering limits.
 
-## Current development roadmap
+## Development roadmap
 
-- [x] Publish a GitHub profile and engineering portfolio landing page.
-- [x] Build a synthetic engine-data analysis project using Python and Pandas.
-- [ ] Add automated tests and data-quality checks.
-- [ ] Add a reproducible exploratory-analysis notebook.
-- [ ] Develop a reliability-analysis example using clearly documented sample data.
-- [ ] Build a baseline anomaly-detection workflow and evaluate its limitations.
-- [ ] Publish an interactive dashboard for the synthetic engine dataset.
+- [x] Publish a professional GitHub portfolio landing page.
+- [x] Build a synthetic engine-data analysis project.
+- [x] Add a reliability calculation starter toolkit.
+- [x] Add engineering data-quality validation examples.
+- [x] Add a synthetic predictive-maintenance ML baseline.
+- [ ] Add automated unit tests and continuous integration.
+- [ ] Add an interactive dashboard and reproducible notebooks.
+- [ ] Expand reliability methods with censoring, confidence intervals and documented assumptions.
+- [ ] Evaluate ML models using leakage-aware, time-based validation.
 
 ## GitHub activity
 
@@ -114,17 +123,16 @@ For data-oriented engineering problems, I use a disciplined workflow:
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ramkumar1792&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub profile statistics"/>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ramkumar1792&layout=compact&hide_border=true" alt="Most used languages"/>
 </div>
-
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ramkumar1792&hide_border=true" alt="GitHub contribution activity graph"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ramkumar1792&hide_border=true" alt="GitHub activity graph"/>
 </div>
 
-## Collaboration & contact
+## Collaboration
 
-I am interested in engineering-data analytics, aerospace problem-solving, Python automation, reliability methods and applied machine learning.
+Interested in engineering-data analytics, aerospace problem-solving, Python automation, reliability methods and applied machine learning.
 
 - GitHub: [@Ramkumar1792](https://github.com/Ramkumar1792)
-- Explore my repositories: [github.com/Ramkumar1792](https://github.com/Ramkumar1792?tab=repositories)
+- [Explore all repositories](https://github.com/Ramkumar1792?tab=repositories)
 
 ---
 
